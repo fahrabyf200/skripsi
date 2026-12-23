@@ -1,0 +1,22 @@
+# ==============================================================================
+# Library Python untuk Masalah 1 (Pengelolaan & Pembersihan Data)
+# ==============================================================================
+
+# Pengolahan data tabular (CSV/Excel, profiling, cleaning, integrasi)
+pandas>=2.2.0
+
+# Operasi numerik dan statistik dasar
+numpy>=1.26.0
+
+# Membaca file Microsoft Excel (.xlsx) melalui Pandas
+openpyxl>=3.1.0
+
+# ==============================================================================
+# Library Python untuk Masalah 2 (Analytical Engine)
+# ==============================================================================
+
+# Uji statistik (signifikansi korelasi p-value dan regresi linear untuk trend)
+scipy>=1.13.0
+
+# Analisis deret waktu & forecasting (Exponential Smoothing / Holt-Winters)
+statsmodels>=0.14.0

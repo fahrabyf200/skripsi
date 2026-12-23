@@ -1,0 +1,55 @@
+# ==============================================================================
+# File .gitignore
+# Berisi daftar file & folder yang TIDAK akan ikut masuk ke Git / GitHub.
+# ==============================================================================
+
+# 1. File dataset mentah berukuran besar (agar repository Git tidak berat)
+src/data/source/*.csv
+src/data/source/*.xlsx
+src/data/source/*.xls
+
+# 2. File hasil output/eksperimen sementara (bisa di-generate ulang lewat kode)
+outputs/*.csv
+outputs/*.parquet
+outputs/*.json
+outputs/*.html
+outputs/*.pdf
+
+# 3. Virtual environment Python (cukup install ulang lewat requirements.txt)
+.venv/
+venv/
+env/
+
+# 4. File cache otomatis buatan Python saat menjalankan kode
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# 5. File konfigurasi rahasia (misalnya API Key LLM nanti)
+.env
+
+# 6. File bawaan sistem operasi / editor
+.DS_Store
+.vscode/
+.idea/
+
+# 7. Konfigurasi, rules, skills, dan catatan AI Assistant / Coding Agent
+# (agar file/folder bawaan AI tidak ikut ter-push ke GitHub)
+.github/copilot-instructions.md
+.copilot/
+.agents/
+.agent/
+_agents/
+_agent/
+.ai/
+.gemini/
+.claude/
+.cursor/
+.cursorrules
+.windsurfrules
+.clinerules
+AGENTS.md
+GEMINI.md
+CLAUDE.md
+
